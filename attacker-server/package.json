@@ -1,0 +1,12 @@
+{
+  "name": "csp-bypass-lab",
+  "version": "1.0.0",
+  "description": "CSP Bypass Lab for Security Testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
